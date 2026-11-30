@@ -5,7 +5,7 @@
    wires up the mobile hamburger menu, and keeps nav links
    highlighted based on which section of the site you're in.
    ══════════════════════════════════════════════════════════════ */
-const LAST_UPDATED = '11/25/2026 @ 12:13 PM CST'; // auto-updated by .githooks/pre-commit on every commit
+const LAST_UPDATED = '11/30/2026 @ 03:35 PM CST'; // auto-updated by .githooks/pre-commit on every commit
 
 // ── CLOUDFLARE WEB ANALYTICS ─────────────────────────────────────
 // Privacy-friendly visitor stats (no cookies). Only runs on the live
@@ -248,8 +248,8 @@ const SEARCH_INDEX = [
     title: 'Recycling & Waste Disposal',
     url: 'environment/recycling.html',
     section: 'Lake & Environment',
-    snippet: 'Information on recycling drop-off locations and waste disposal for Lake Julia area residents.',
-    body: 'recycling waste disposal trash garbage recycling center crandon three lakes drop-off hazardous waste cardboard plastic glass metal compost oneida county forest county landfill solid waste'
+    snippet: 'Where to take garbage, recycling, hazardous waste, and bulky items. Options in Three Lakes, Hiles, Eagle River, and Rhinelander.',
+    body: 'recycling waste disposal trash garbage transfer station three lakes hiles rhinelander eagle river drop-off hazardous waste household hazardous waste cardboard paper glass plastics cans furniture mattress appliances electronics tires demo debris demolition scrap metal batteries brush yard waste stumps shingles fluorescent bulbs propane oil antifreeze paint solvents pesticides mercury aerosols freon republic services jack frost town of lincoln shell station convenience trailer oneida county solid waste vilas county highway g landfill habitat restore northwoods reuse building materials coupons permit dumping permit babcock babcock road north end south end camera surveillance'
   },
   {
     title: 'History — Overview',

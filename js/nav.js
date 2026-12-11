@@ -5,7 +5,7 @@
    wires up the mobile hamburger menu, and keeps nav links
    highlighted based on which section of the site you're in.
    ══════════════════════════════════════════════════════════════ */
-const LAST_UPDATED = '12/04/2026 @ 12:17 PM CST'; // auto-updated by .githooks/pre-commit on every commit
+const LAST_UPDATED = '12/11/2026 @ 02:43 PM CST'; // auto-updated by .githooks/pre-commit on every commit
 
 // ── CLOUDFLARE WEB ANALYTICS ─────────────────────────────────────
 // Privacy-friendly visitor stats (no cookies). Only runs on the live
@@ -429,11 +429,12 @@ function buildFooter() {
 <footer>
   <div class="footer-inner">
     <!-- Branding and contact info -->
-    <div>
+    <div style="max-width: 320px;">
       <div class="footer-brand">Lake Julia Association, Inc.</div>
       <div class="footer-sub">
         Oneida &amp; Forest Counties, Wisconsin<br>
         <a href="mailto:scottoschlueter@gmail.com?cc=jrfranke72@gmail.com">Contact Administrator</a><br>
+        <span style="font-size:0.75rem; opacity:0.65; font-style:italic;">Content reflects the board's best current knowledge and is updated as needed, not on a fixed schedule. Please <a href="mailto:scottoschlueter@gmail.com?cc=jrfranke72@gmail.com&subject=LJA%20Website%20Feedback" style="color:inherit;">contact the site administrator</a> if you notice an error or inconsistency.</span><br>
         <span style="font-size:0.75rem; opacity:0.65;">Site Last Updated: ${LAST_UPDATED}</span>
       </div>
     </div>
@@ -449,8 +450,10 @@ function buildFooter() {
     <!-- External links column -->
     <div class="footer-col">
       <h4>External</h4>
-      <a href="https://apps.dnr.wi.gov/lakes/lakepages/LakeDetail.aspx?wbic=1614300" target="_blank">Wisconsin DNR — Julia Lake</a>
+      <a href="https://apps.dnr.wi.gov/lakes/lakepages/LakeDetail.aspx?wbic=1614300" target="_blank">Wisconsin DNR - Julia Lake</a>
       <a href="http://tlwa.org" target="_blank">Three Lakes Waterfront Assn</a>
+      <a href="https://www.oneidacountywi.gov/" target="_blank">Oneida County</a>
+      <a href="https://co.forest.wi.gov/" target="_blank">Forest County</a>
       <a href="https://www.facebook.com/lakejulia" target="_blank">Facebook</a>
     </div>
   </div>
